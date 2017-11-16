@@ -1,4 +1,4 @@
-# Bienvenido a mi repositorio personal sobre **estadística** y **machine learning** con **R**
+# Bienvenido a mi repositorio personal sobre estadística y _machine learning_ con R
 
 En el siguiente listado podeis encontrar los temas disponibles:
 
