@@ -8,6 +8,8 @@ Este repositorio contiene apuntes personales sobre estadística, bioestadística
 
 + [Análisis de la homogeneidad de varianza, homocedasticidad](https://github.com/JoaquinAmatRodrigo/Estadistica-con-R/blob/master/PDF_format/9_Analisis_de_la_homogeneidad_de_varianza__homocedasticidad.pdf)
 
++ [Text mining con R: ejemplo práctico Twitter](https://github.com/JoaquinAmatRodrigo/Estadistica-con-R/blob/master/PDF_format/38_Text_minig_con_R_ejemplo_practico_Twitter.pdf)
+
 + [T-test](https://github.com/JoaquinAmatRodrigo/Estadistica-con-R/blob/master/PDF_format/12_T-test.pdf)
 
 + [Inferencia para variables categóricas: proporciones, intervalos de confianza y test de hípótesis](https://github.com/JoaquinAmatRodrigo/Estadistica-con-R/blob/master/PDF_format/15_Inferencia_para_variables_categ%C3%B3ricas__proporciones__Intervalos_de_confianza_y_test_de_h%C3%ADpotesis.pdf)
