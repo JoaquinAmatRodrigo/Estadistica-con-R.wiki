@@ -60,4 +60,4 @@ Este repositorio contiene apuntes personales sobre estadística, bioestadística
 
 + [Text mining con R: ejemplo práctico Twitter](https://github.com/JoaquinAmatRodrigo/Estadistica-con-R/blob/master/PDF_format/38_Text_minig_con_R_ejemplo_practico_Twitter.pdf)
 
-+ [Sistemas de recomendación con R](https://github.com/JoaquinAmatRodrigo/Estadistica-con-R/blob/master/PDF_format/39_Sistemas_de_recomendacion.pdf)
++ [Sistemas de recomendación con R](https://github.com/JoaquinAmatRodrigo/Estadistica-con-R/blob/master/PDF_format/39_Sistemas_de_recomendacion_con_R.pdf)
